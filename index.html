@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0A0608;--bg2:#160A0F;--text:#F8F3F4;--muted:#BDB0B4;--violet:#C0627A;--gold:#F0A9B7;--line:rgba(255,255,255,.14);--glass:rgba(255,255,255,.045);--display:"Instrument Serif",Georgia,"Times New Roman",serif;--body:"Instrument Sans","Segoe UI",Helvetica,Arial,sans-serif}
+:root{--bg:#0A0608;--bg2:#160A0F;--text:#F8F3F4;--muted:#DDD3D6;--violet:#EC9DAE;--gold:#F4B3C0;--line:rgba(255,255,255,.22);--glass:rgba(255,255,255,.045);--display:"Instrument Serif",Georgia,"Times New Roman",serif;--body:"Instrument Sans","Segoe UI",Helvetica,Arial,sans-serif}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--text);font-family:var(--body);font-size:1.0625rem;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
@@ -223,18 +223,28 @@ h1 span em{animation:none;transform:none}
 .belt div,.status i,.scroll::after,.pipe li,.chip,.portrait::before,.portrait::after{animation:none}
 }
 
-/* wine theme: serif display type */
+/* wine theme: serif for large display type only, sans for everything small */
 html{font-synthesis:none}
-h1,h2,h3,.name,.tag,.hook,.hook b,.chip b,.fact strong,.num,.won b,.when,.belt div{font-weight:400}
-h1{font-size:clamp(2.9rem,5.7vw,4.9rem);line-height:1;letter-spacing:-.015em}
-h2,.contact h2{letter-spacing:-.015em}
-h3{font-size:1.6rem;letter-spacing:-.005em}
+body{font-size:1.125rem;line-height:1.65}
+h1,h2,.hook,.hook b,.fact strong,.chip b,.won b{font-weight:400}
+h1{font-size:clamp(2.9rem,5.7vw,4.9rem);line-height:1.02;letter-spacing:-.012em}
+h1 .dim em{color:#E9E1E3}
+h2,.contact h2{letter-spacing:-.012em}
 h1 .glow em{-webkit-background-clip:border-box;background-clip:border-box;color:var(--gold);font-style:italic}
-.hook{font-size:clamp(1.5rem,2.8vw,2.2rem);letter-spacing:-.01em}
+.hook{font-size:clamp(1.55rem,2.8vw,2.25rem);letter-spacing:-.005em}
 .hook b{font-style:italic;text-shadow:none}
-.name{font-size:1.5rem}.tag{font-size:1.5rem}.when{font-size:1.2rem}.chip b{font-size:1.7rem}.num{font-size:1.45rem}.won b{font-size:1.35rem}
-.belt div{font-size:1.5rem}
-.hero::before{background:radial-gradient(circle,rgba(122,42,58,.55) 0%,rgba(122,42,58,.18) 38%,transparent 64%)}
+h3,.name,.tag,.when,.num,.belt div{font-family:var(--body);font-weight:600;letter-spacing:-.01em}
+h3{font-size:1.3rem}
+.role h3{font-family:var(--display);font-weight:400;letter-spacing:-.01em}
+.chip b{font-size:1.8rem}.won b{font-size:1.4rem}
+.chip,.fact span,.tag small{color:var(--text)}
+.card p,.role ul,.sub,.lede,.study dd,.measure{color:var(--muted)}
+.card p{font-size:1.05rem}
+.nav a{color:var(--text);opacity:.85}.nav a:hover{opacity:1}.nav a.cta{opacity:1}
+.tags span{font-size:1rem;color:var(--text)}
+.status{color:var(--text)}
+.card{background:linear-gradient(160deg,rgba(176,74,98,.22),rgba(255,255,255,.05) 55%)}
+.hero::before{background:radial-gradient(circle,rgba(122,42,58,.5) 0%,rgba(122,42,58,.16) 38%,transparent 64%)}
 </style>
 </head>
 <body>
